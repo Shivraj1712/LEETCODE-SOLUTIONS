@@ -1,14 +1,14 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int,int> mp;
-        for(auto i =0 ; i < nums.size(); ++i){
-            int val = target - nums[i];
-            if(mp.count(val)){
+        unordered_map<int32_t,int32_t> mp;
+        for(auto i = 0 ; i < static_cast<int32_t>(nums.size()); ++i){
+            int32_t val = target - nums[i];
+            if(mp.contains(val)){
                 return {mp[val],i};
             }
             mp[nums[i]] = i ;
         }
-        return {-1,-1};
+        return {};
     }
 };
