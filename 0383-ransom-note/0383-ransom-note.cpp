@@ -1,12 +1,12 @@
 class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
-        unordered_map<char,int> freq1, freq2;
-        for(auto i : ransomNote) freq1[i-'a']++;
-        for(auto i : magazine) freq2[i-'a']++;
-        for(auto &[ch,count] : freq1){
-            if(freq2.find(ch) == freq2.end()) return false;
-            if(count > freq2[ch]) return false;
+        if(ransomNote.size() > magazine.size()) return false;
+        unordered_map<char,int32_t> m1,m2;
+        for(const auto i : ransomNote) m1[i-'a']++;
+        for(const auto i : magazine) m2[i-'a']++;
+        for(const auto &[key,value] : m1){
+            if(!m2.contains(key) || value > m2[key]) return false;
         }
         return true;
     }
