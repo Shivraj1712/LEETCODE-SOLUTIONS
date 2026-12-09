@@ -79,6 +79,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0890-find-and-replace-pattern](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0890-find-and-replace-pattern) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1051-height-checker) |
 | [1109-corporate-flight-bookings](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
@@ -166,6 +167,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0633-sum-of-square-numbers) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 ## Counting Sort
 |  |
@@ -197,6 +199,7 @@
 | [0303-range-sum-query-immutable](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -273,4 +276,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0347-top-k-frequent-elements) |
+## Sliding Window
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
