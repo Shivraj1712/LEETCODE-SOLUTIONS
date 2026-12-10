@@ -95,6 +95,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1991-find-the-middle-index-in-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
 ## Hash Table
 |  |
@@ -132,6 +134,7 @@
 | [1748-sum-of-unique-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1748-sum-of-unique-elements) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
