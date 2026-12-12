@@ -93,6 +93,7 @@
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1929-concatenation-of-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1991-find-the-middle-index-in-array) |
+| [2090-k-radius-subarray-averages](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2090-k-radius-subarray-averages) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2270-number-of-ways-to-split-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2270-number-of-ways-to-split-array) |
@@ -285,4 +286,5 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
+| [2090-k-radius-subarray-averages](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2090-k-radius-subarray-averages) |
 <!---LeetCode Topics End-->
