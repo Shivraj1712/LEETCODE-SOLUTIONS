@@ -40,6 +40,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
@@ -171,6 +172,7 @@
 | ------- |
 | [0118-pascals-triangle](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0647-palindromic-substrings](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0647-palindromic-substrings) |
 ## Binary Search
@@ -247,6 +249,7 @@
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0231-power-of-two) |
+| [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -294,4 +297,8 @@
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
 | [2090-k-radius-subarray-averages](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2090-k-radius-subarray-averages) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
