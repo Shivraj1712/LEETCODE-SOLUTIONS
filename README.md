@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0326-power-of-three) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0380-insert-delete-getrandom-o1) |
 | [0507-perfect-number](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0507-perfect-number) |
@@ -111,6 +112,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
@@ -301,4 +303,8 @@
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
