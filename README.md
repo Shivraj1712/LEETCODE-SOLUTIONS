@@ -44,6 +44,7 @@
 | [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Two Pointers
@@ -99,6 +100,7 @@
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1748-sum-of-unique-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1748-sum-of-unique-elements) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1991-find-the-middle-index-in-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2090-k-radius-subarray-averages) |
@@ -167,6 +169,7 @@
 | [0791-custom-sort-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0791-custom-sort-string) |
 | [1051-height-checker](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1051-height-checker) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
+| [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## String Matching
@@ -200,6 +203,7 @@
 | [1051-height-checker](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1051-height-checker) |
 | [1748-sum-of-unique-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1748-sum-of-unique-elements) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Bubble Sort
 |  |
