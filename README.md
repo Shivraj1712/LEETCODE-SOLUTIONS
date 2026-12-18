@@ -44,6 +44,7 @@
 | [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0860-lemonade-change](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0860-lemonade-change) |
 | [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -86,6 +87,7 @@
 | [0692-top-k-frequent-words](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0860-lemonade-change) |
 | [0890-find-and-replace-pattern](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0890-find-and-replace-pattern) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1004-max-consecutive-ones-iii) |
