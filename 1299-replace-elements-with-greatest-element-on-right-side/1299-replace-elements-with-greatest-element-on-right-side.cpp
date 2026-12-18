@@ -1,15 +1,15 @@
 class Solution {
 public:
     vector<int> replaceElements(vector<int>& arr) {
-        int n = arr.size();
-        for(auto i = 0 ; i < n ; ++i){
-            int temp = 0;
-            for(auto j = i + 1 ; j < n ; ++j){
-                temp = (temp > arr[j]) ? temp : arr[j];
-            }
-            swap(arr[i],temp);
+        if(arr.size() == 1) return {-1};
+        int max_element = -1;
+        reverse(arr.begin(),arr.end());
+        for(auto i = 0 ; i < static_cast<int>(arr.size()); ++i){
+            int temp = arr[i];
+            arr[i] = max_element ;
+            max_element = max(max_element,temp);
         }
-        arr.back() = -1;
+        reverse(arr.begin(),arr.end());
         return arr;
     }
 };
