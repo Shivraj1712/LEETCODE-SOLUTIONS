@@ -36,6 +36,7 @@
 | [0890-find-and-replace-pattern](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0890-find-and-replace-pattern) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1408-string-matching-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1408-string-matching-in-an-array) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
 | [2678-number-of-senior-citizens](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2678-number-of-senior-citizens) |
 ## Greedy
@@ -45,6 +46,7 @@
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0860-lemonade-change](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0860-lemonade-change) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1833-maximum-ice-cream-bars](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1833-maximum-ice-cream-bars) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -98,6 +100,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1408-string-matching-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1408-string-matching-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1748-sum-of-unique-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1748-sum-of-unique-elements) |
@@ -186,6 +189,7 @@
 | [0397-integer-replacement](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0435-non-overlapping-intervals) |
 | [0647-palindromic-substrings](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0647-palindromic-substrings) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Binary Search
 |  |
 | ------- |
