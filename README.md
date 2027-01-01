@@ -16,6 +16,7 @@
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
+| [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 ## String
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 | [2678-number-of-senior-citizens](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2678-number-of-senior-citizens) |
 | [3151-special-array-i](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/3151-special-array-i) |
 ## Simulation
@@ -250,6 +252,7 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
+| [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 ## Ternary Search
 |  |
 | ------- |
@@ -321,4 +324,5 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
+| [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 <!---LeetCode Topics End-->
