@@ -89,6 +89,7 @@
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0692-top-k-frequent-words](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0724-find-pivot-index) |
+| [0766-toeplitz-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0766-toeplitz-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0860-lemonade-change) |
 | [0890-find-and-replace-pattern](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0890-find-and-replace-pattern) |
@@ -251,6 +252,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
+| [0766-toeplitz-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0766-toeplitz-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
 | [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 ## Ternary Search
