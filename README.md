@@ -38,6 +38,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1408-string-matching-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1408-string-matching-in-an-array) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1903-largest-odd-number-in-string) |
 | [2678-number-of-senior-citizens](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2678-number-of-senior-citizens) |
 ## Greedy
@@ -156,6 +157,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1207-unique-number-of-occurrences](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1207-unique-number-of-occurrences) |
 | [1748-sum-of-unique-elements](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
