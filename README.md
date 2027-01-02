@@ -119,6 +119,7 @@
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [2596-check-knight-tour-configuration](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 | [2678-number-of-senior-citizens](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2678-number-of-senior-citizens) |
 | [3151-special-array-i](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/3151-special-array-i) |
@@ -129,6 +130,7 @@
 | [1929-concatenation-of-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2295-replace-elements-in-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
+| [2596-check-knight-tour-configuration](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2596-check-knight-tour-configuration) |
 ## Hash Table
 |  |
 | ------- |
@@ -254,6 +256,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0766-toeplitz-matrix](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0766-toeplitz-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2352-equal-row-and-column-pairs) |
+| [2596-check-knight-tour-configuration](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2596-check-knight-tour-configuration) |
 | [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
 ## Ternary Search
 |  |
@@ -327,4 +330,12 @@
 | ------- |
 | [0258-add-digits](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [2614-prime-in-diagonal](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2614-prime-in-diagonal) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Shivraj1712/LEETCODE-SOLUTIONS/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
